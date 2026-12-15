@@ -1,2 +1,2 @@
-# Respository
-Dit is de respository voor back end development
+# Repository
+Dit is de repository voor back end development
